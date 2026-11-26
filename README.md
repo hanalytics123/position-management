@@ -11,7 +11,7 @@ A Python workflow will help to address this challenge by consolidating data from
 
 ### Tools & Technologies
 - Language: Python (v3.12)
-- Core Packages:
+- Core Packages: ```pandas``` ```openpyxl```
 - Code Assistance: GPT-6.1 (used for debugging and code scaffolding)
 
 ### Reproducibility
